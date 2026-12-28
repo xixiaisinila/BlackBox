@@ -1,7 +1,7 @@
 <!-- Telegram - @ZENINXOP -->
 <resources>
-    <string name="app_name">VirtualApp</string>
-    <string name="vxp">VirtualApp</string>
+    <string name="app_name">枫的沙盒</string>
+    <string name="vxp">枫的沙盒</string>
     <string name="wait">Please wait…</string>
     <string name="desktop">Desktop</string>
     <string name="add_app">Add App</string>
