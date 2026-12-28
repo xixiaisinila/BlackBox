@@ -21,9 +21,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android SDK and NDK
         run: sdkmanager "platforms;android-35" "platforms;android-36" "build-tools;35.0.0" "ndk;21.4.7075529"
 
