@@ -5,7 +5,7 @@ android {
     namespace 'io.virtualapp'
     compileSdk 36
     defaultConfig {
-        applicationId "io.va.exposed64"
+        applicationId "io.feng.sandbox"
         minSdkVersion 21
         targetSdkVersion 35
         versionCode 1
